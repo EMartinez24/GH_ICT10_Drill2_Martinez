@@ -1,0 +1,19 @@
+body {
+    background-color: #2ED9A1;
+    color: black;
+}
+form {
+    text-align: center;
+    background-color: #70fccd;
+    color: white;
+    padding: 20px;
+}
+h2 {
+    color: black;
+}
+#display1 {
+    background-color: #007850;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
